@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alvo Marketing Digital — Diagnóstico e Proposta</title>
+  <meta name="description" content="Preencha o diagnóstico e receba um plano de alavancagem em tráfego pago e redes sociais." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{brand:{50:'#ecfdf5',100:'#d1fae5',200:'#a7f3d0',300:'#6ee7b7',400:'#34d399',500:'#10b981',600:'#059669',700:'#047857',800:'#065f46',900:'#064e3b'}}}}}</script>
+  <style>html{scroll-behavior:smooth}body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}</style>
+</head>
+<body class="bg-neutral-950 text-white">
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-neutral-900 via-neutral-900/60 to-neutral-950"></div>
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-24">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="inline-block text-xs tracking-widest uppercase text-brand-300/80 mb-3">Alavancagem real para o seu negócio</p>
+          <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Diagnóstico rápido → <span class="text-brand-400">Plano de Tráfego Pago</span></h1>
+          <p class="text-neutral-300 mt-4 text-lg">Leva 3 minutos. Você recebe sugestões claras para redes sociais + mídia paga.</p>
+          <div class="flex flex-wrap items-center gap-3 mt-6">
+            <a href="#form" class="px-5 py-3 rounded-2xl bg-brand-500 hover:bg-brand-400 text-neutral-950 font-semibold shadow-xl shadow-brand-500/20">Começar agora</a>
+            <a target="_blank" rel="noopener" href="https://wa.me/5519989966216?text=Quero%20meu%20diagn%C3%B3stico%20de%20marketing" class="px-5 py-3 rounded-2xl bg-neutral-800 hover:bg-neutral-700 font-semibold">Falar no WhatsApp</a>
+          </div>
+        </div>
+        <div class="bg-neutral-900/60 border border-neutral-800 rounded-3xl p-6 md:p-8">
+          <ul class="space-y-4 text-neutral-300">
+            <li class="flex gap-3"><span class="text-brand-400">▸</span> Mapeamos suas redes e anúncios</li>
+            <li class="flex gap-3"><span class="text-brand-400">▸</span> Oportunidades de ROI em até 30 dias</li>
+            <li class="flex gap-3"><span class="text-brand-400">▸</span> Mini‑plano tático com metas claras</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="form" class="max-w-5xl mx-auto px-6 pb-24">
+    <section class="bg-neutral-900/60 border border-neutral-800 rounded-3xl p-6 md:p-10">
+      <h2 class="text-2xl md:text-3xl font-bold">Diagnóstico de Redes + Tráfego</h2>
+      <p class="text-neutral-300 mt-2">Preencha e receba seu plano de alavancagem.</p>
+
+      <!-- ENVIO SEM CADASTRO usando FormSubmit (vai para contato@alvomarketing.digital).
+           Na 1ª vez você receberá um e-mail de confirmação do FormSubmit. -->
+      <form id="leadForm" action="https://formsubmit.co/contato@alvomarketing.digital" method="POST" class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Anti-bot e config -->
+        <input type="hidden" name="_subject" value="Novo diagnóstico — Alvo Marketing Digital">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="box">
+        <input type="hidden" name="_next" value="https://alvo.md.digital/">
+
+        <!-- Contato -->
+        <div class="md:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div><label class="block text-sm text-neutral-300 mb-1">Seu nome*</label><input required name="nome" type="text" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400" placeholder="Ex.: Ana Souza"></div>
+          <div><label class="block text-sm text-neutral-300 mb-1">WhatsApp*</label><input required name="whatsapp" type="tel" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400" placeholder="(DDD) 90000‑0000"></div>
+          <div><label class="block text-sm text-neutral-300 mb-1">E‑mail*</label><input required name="email" type="email" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400" placeholder="voce@empresa.com"></div>
+        </div>
+
+        <!-- Empresa -->
+        <div><label class="block text-sm text-neutral-300 mb-1">Nome da empresa*</label><input required name="empresa" type="text" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400" placeholder="Nome fantasia"></div>
+        <div><label class="block text-sm text-neutral-300 mb-1">Site (se houver)</label><input name="site" type="url" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400" placeholder="https://..."></div>
+
+        <!-- Redes -->
+        <div class="md:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div><label class="block text-sm text-neutral-300 mb-1">Instagram</label><input name="instagram" type="text" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400" placeholder="@seuperfil"></div>
+          <div><label class="block text-sm text-neutral-300 mb-1">Facebook</label><input name="facebook" type="text" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400" placeholder="/sua.pagina"></div>
+          <div><label class="block text-sm text-neutral-300 mb-1">TikTok / YouTube</label><input name="tiktok_youtube" type="text" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400" placeholder="@seucanal"></div>
+        </div>
+
+        <!-- Objetivo -->
+        <div class="md:col-span-2">
+          <label class="block text-sm text-neutral-300 mb-1">Principal objetivo nos próximos 90 dias*</label>
+          <select required name="objetivo_90" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400">
+            <option value="">Selecionar…</option>
+            <option>Gerar mais leads qualificados</option>
+            <option>Vender mais online</option>
+            <option>Aumentar visitas na loja física</option>
+            <option>Crescer seguidores e engajamento</option>
+            <option>Posicionar marca / Lançamento</option>
+          </select>
+        </div>
+
+        <!-- Oferta -->
+        <div class="md:col-span-2">
+          <label class="block text-sm text-neutral-300 mb-1">Descreva brevemente seu produto/serviço e principal oferta*</label>
+          <textarea required name="oferta" rows="4" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400" placeholder="Ex.: Serviço X, ticket R$ 180, diferencial Y, região Z."></textarea>
+        </div>
+
+        <!-- Tráfego -->
+        <div>
+          <label class="block text-sm text-neutral-300 mb-1">Já investe em tráfego pago?*</label>
+          <select required name="investe_trafego" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400">
+            <option value="">Selecionar…</option>
+            <option>Nunca investi</option>
+            <option>Sim, invisto sem gestão profissional</option>
+            <option>Sim, com gestão profissional</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm text-neutral-300 mb-1">Orçamento mensal estimado*</label>
+          <select required name="orcamento" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400">
+            <option value="">Selecionar…</option>
+            <option>Até R$ 500</option>
+            <option>R$ 500 – R$ 1.500</option>
+            <option>R$ 1.500 – R$ 3.000</option>
+            <option>R$ 3.000 – R$ 6.000</option>
+            <option>Acima de R$ 6.000</option>
+          </select>
+        </div>
+
+        <!-- Público -->
+        <div><label class="block text-sm text-neutral-300 mb-1">Região de atendimento*</label><input required name="regiao" type="text" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400"></div>
+        <div><label class="block text-sm text-neutral-300 mb-1">Público-alvo*</label><input required name="publico" type="text" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400"></div>
+
+        <!-- Métricas -->
+        <div class="md:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div><label class="block text-sm text-neutral-300 mb-1">Seguidores (Instagram)</label><input name="seguidores_ig" type="number" min="0" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400"></div>
+          <div><label class="block text-sm text-neutral-300 mb-1">Leads/mês</label><input name="leads_mes" type="number" min="0" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400"></div>
+          <div><label class="block text-sm text-neutral-300 mb-1">Taxa de conversão (%)</label><input name="taxa_conv" type="number" min="0" max="100" step="0.1" class="w-full rounded-xl bg-neutral-950 border border-neutral-800 px-4 py-3 outline-none focus:border-brand-400"></div>
+        </div>
+
+        <!-- LGPD -->
+        <div class="md:col-span-2 flex items-start gap-3">
+          <input required id="lgpd" type="checkbox" class="mt-1 h-5 w-5 rounded border-neutral-700 bg-neutral-950">
+          <label for="lgpd" class="text-sm text-neutral-300">Autorizo o uso dos meus dados para contato e envio da proposta, conforme a LGPD.</label>
+        </div>
+
+        <div class="md:col-span-2 flex flex-wrap items-center gap-3">
+          <button type="submit" class="px-6 py-3 rounded-2xl bg-brand-500 hover:bg-brand-400 text-neutral-950 font-semibold shadow-xl shadow-brand-500/20">Receber meu plano de alavancagem</button>
+          <a target="_blank" rel="noopener" href="https://wa.me/5519989966216?text=Enviei%20o%20formul%C3%A1rio%20do%20site%20e%20quero%20acelerar%20o%20diagn%C3%B3stico" class="px-6 py-3 rounded-2xl bg-neutral-800 hover:bg-neutral-700 font-semibold">Acelerar via WhatsApp</a>
+          <span id="status" class="text-sm text-neutral-400"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="border-t border-neutral-900/60">
+    <div class="max-w-6xl mx-auto px-6 py-10 text-sm text-neutral-400 flex flex-col md:flex-row items-center md:justify-between gap-3">
+      <p>© <span id="year"></span> Alvo Marketing Digital • Rio Claro/SP</p>
+      <div class="flex items-center gap-4">
+        <a class="hover:text-white" href="https://www.instagram.com/alvo.md.digital" target="_blank" rel="noopener">@alvo.md.digital</a>
+        <a class="hover:text-white" href="mailto:contato@alvomarketing.digital">contato@alvomarketing.digital</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=(new Date()).getFullYear()</script>
+</body>
+</html>
